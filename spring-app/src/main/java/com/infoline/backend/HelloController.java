@@ -1,3 +1,4 @@
+// CI test
 package com.infoline.backend;
 
 import org.springframework.web.bind.annotation.GetMapping;
