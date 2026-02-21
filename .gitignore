@@ -1,0 +1,14 @@
+spring-app/target/
+*.jar
+
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/lambda.zip
+terraform/minikube-linux-amd64
+
+node_modules/
+
+.DS_Store
+.idea
+.vscode
