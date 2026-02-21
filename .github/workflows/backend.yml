@@ -20,4 +20,4 @@ jobs:
     - name: Build Spring Boot
       run: |
         cd spring-app
-        ./mvnm clean package -DskipTests
+        mvn clean package -DskipTests
