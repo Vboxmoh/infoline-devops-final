@@ -20,4 +20,5 @@ jobs:
     - name: Build Spring Boot
       run: |
         cd spring-app
-        mvn clean package -DskipTests
+        chmod +x mvnw
+        ./mvnw clean package -DskipTests
